@@ -12,7 +12,6 @@ if($_SERVER["REQUEST_METHOD"] == "POST"){
     $existSql = "SELECT * FROM `users` WHERE username = '$username'";
     $result = mysqli_query($conn, $existSql);
     $numExistRows = mysqli_num_rows($result);
-    $hash = 0;
     if($numExistRows > 0){
         // $exists = true;
         $showError = "Username Already Exists";
